@@ -1,0 +1,80 @@
+@font-face {
+    font-family: "digitalNumbers";
+    src: url("fonts/digitalnumbers-regular.ttf");
+}
+
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 75px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #e7e7e7;
+    text-align: center;
+    background-color: #1B244A;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.458);
+}
+
+.innerContainer{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.blackBox{
+    min-width: 155px;
+    height: 120px;
+    background-color: #080001;
+    padding: 0 5px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 4em;
+    color: #F94F6D;
+    font-family: "digitalNumbers";
+    border-radius: 5px;
+}
+
+h3{
+    font-size: 2em;
+}
+
+.controlBox{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.controlBox button{
+    background-color: #1B244A;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 2px solid #9AABD8;
+    color: #9AABD8;
+    font-family: "digitalNumbers";
+    font-weight: bold;
+    transition: all 0.25s;
+}
+
+.controlBox button:hover{
+    background-color: #9AABD8;
+    color: #1B244A;
+    cursor: pointer;
+}
