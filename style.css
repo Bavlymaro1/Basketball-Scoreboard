@@ -37,13 +37,14 @@ body{
 }
 
 .blackBox{
+    position: relative;
     min-width: 155px;
     height: 120px;
     background-color: #080001;
-    padding: 0 5px;
+    padding-right: 1px;
 
     display: flex;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
     text-align: center;
     font-size: 4em;
@@ -77,4 +78,14 @@ h3{
     background-color: #9AABD8;
     color: #1B244A;
     cursor: pointer;
+}
+
+.numberPlaceholder{
+    position: absolute;
+    color: #313131;
+}
+
+.realNumber{
+    position: relative;
+    z-index: 2;
 }
